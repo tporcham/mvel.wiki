@@ -10,7 +10,7 @@ In this expression, we simply have a single identifier (user.name), which by its
 MVEL can even be used for evaluating a boolean expression:
 `user.name == 'John Doe'` 
  
-Like Java, MVEL supports the full gambit of operator precedence rules, including the ability to use bracketing to control execution order.
+Like Java, MVEL supports the full gambit of operator precedence rules, including the ability to use bracketing to control execution order.  
 `(user.name == 'John Doe') && ((x * 2) - 1) > 20`
 
 ## Multiple statements
