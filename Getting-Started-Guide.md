@@ -3,7 +3,7 @@ MVEL is very easy to use, and just as easy to integrate into your application. L
 This simple expression asks MVEL if the value of foo.name is equal to "Mr. Foo". Simple enough, but what exactly is foo in this case? Well, it can be at least two things:
 
 * A property of a [Context Object](Context+Object) or
-* An [External Variable](External+Variable)
+* An External Variable
 
 A context object is something you can use as the base of your expression by which MVEL will attempt to map identifiers to. Consider the following example:
 
