@@ -28,4 +28,4 @@ sometMethod(@foreach{types, identifiers as type, identifier}type identifier@end{
 The string supplied, @end{","}, at the end is optional and is the delimiter used between each iteration.
 
 ### See Also
-* Templating Guide
+* [Templating Guide](Templating+Guide)
