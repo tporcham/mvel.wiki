@@ -4,5 +4,5 @@ Value emptiness in MVEL is different than a reference being null. Emptiness refe
 * a collection has a **size of 0**
 * a string has a **length of 0**
 * a string has a length greater than 0 but is **comprised only of whitespace**
-* a **boolean **value is **false**
+* a **boolean** value is **false**
 * a numeric **value is 0**
