@@ -1,5 +1,6 @@
+1. [Contents](Home)
 1. [Getting Started](Getting+Started+Guide)
-2. [Language Guide](Language+Guide)
+1. [Language Guide](Language+Guide)
    * [Basic Syntax](Basic+Syntax)
    * [Operators](Operators)
    * [Value Tests](ValueTests)
