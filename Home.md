@@ -13,12 +13,11 @@ MVEL 1.x expressions may consist of:
 * Method invocations
 * Variable assignments
 
-Contents
-***
+## Contents
 
 1. [Basic Syntax](BasicSyntax)
 1. [Operators](Operators)
-1. [Value Tests](Value Tests)
+1. [Value Tests](ValueTests)
 1. [Inline List, Maps and Arrays](ListsMapsArrays)
 1. [Property Navigation](PropertyNavigation)
 1. [Control Flow](ControlFlow)
@@ -29,8 +28,8 @@ Contents
 1. [Typing](Typing)
 1. [Language FAQ](LanguageFAQ)
 
-Extras
-***
+## Extras
+
 [Sample Scripts](SampleScripts)
 
 Still Stuck? [CoreConfidenceTests](/tporcham/mvel/blob/master/src/test/java/org/mvel/tests/main/CoreConfidenceTests.java
