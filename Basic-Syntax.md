@@ -12,6 +12,19 @@ MVEL can even be used for evaluating a boolean expression:
 Like Java, MVEL supports the full gambit of operator precedence rules, including the ability to use bracketing to control execution order.  
 `(user.name == 'John Doe') && ((x * 2) - 1) > 20`
 
+## Comments
+MVEL support Java style comments, single line comments starting with //, for example
+```java
+a = 3 + 5; //comment until end of line
+//single line comments can also start at beginning of the line
+```
+and multi line comments starting with /* and ending with */, for example
+```java
+/* this is a multi line
+comment that is ignored by the MVEL interpreter/compiler */
+a = 3 + 5;
+```
+
 ## Multiple statements
 You may write scripts with an arbitrary number of statements using the semi-colon to denote the termination of a statement. This is required in all cases except in cases where there is only one statement, or for the last statement in a script.  
 `statement1; statement2; statement3`  
