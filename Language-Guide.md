@@ -17,17 +17,17 @@ MVEL 1.x expressions may consist of:
 1. [Value Tests](ValueTests)
 1. [Inline List, Maps and Arrays](Inline+List,+Maps+and+Arrays)
 1. [Property Navigation](Property+Navigation)
-1. [Control Flow](ControlFlow)
-1. [Projections and Folds](ProjectionsFolds)
+1. [Control Flow](Control+Flow)
+1. [Projections and Folds](Projections+and+Folds)
 1. [Assignments](Assignments)
 1. [Macros](Macros)
 1. [Interceptors](Interceptors)
 1. [Typing](Typing)
-1. [Language FAQ](LanguageFAQ)
+1. [Language FAQ](Language+FAQ)
 
 ## Extras
 
-[Sample Scripts](SampleScripts)
+[Sample Scripts](Sample+Scripts)
 
 Still Stuck? [CoreConfidenceTests](/tporcham/mvel/blob/master/src/test/java/org/mvel/tests/main/CoreConfidenceTests.java
 ) is a good place to look for examples on all of MVEL's language capabilities.
