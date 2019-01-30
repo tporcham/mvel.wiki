@@ -49,7 +49,7 @@ The following chart is a complete list and description of all operators present 
 | Operator  | Description | Example |
 | --------- | ----------- | ------- |
 | `+`       | String Concatenation.  Overloaded operator for concatenating two strings together.   | `"foo" + "bar"` |
-| `#`      | [Concatenation Operator](ConcatenationOperator).  Concatenates two literals as strings. | `1 # 2 returns "12"` |
-| `in`       | Projection/Fold. Projects across a collection.  See: [Projections and Folds](ProjectionsFolds).  | `(foo in list) ` |
+| `#`      | [Concatenation Operator](Concatenation+Operator).  Concatenates two literals as strings. | `1 # 2 returns "12"` |
+| `in`       | Projection/Fold. Projects across a collection.  See: [Projections and Folds](Projections+and+Folds).  | `(foo in list) ` |
 | `=`       | Assignment.  Assigns the value on the right to the variable on the left.  | `var = "foobar"` |
 
