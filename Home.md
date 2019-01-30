@@ -31,3 +31,6 @@ Contents
 Extras
 ***
 [Sample Scripts](SampleScripts)
+
+Still Stuck? [CoreConfidenceTests](/tporcham/mvel/blob/master/src/test/java/org/mvel/tests/main/CoreConfidenceTests.java
+) is a good place to look for examples on all of MVEL's language capabilities.
