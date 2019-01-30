@@ -15,4 +15,3 @@ MVEL Templates preserve all whitespace, so keep that in mind, depending on the t
 
 ### See also
 * [Templating Guide](Templating+Guide)
-* [Template Iteration](Template+Iteration)
