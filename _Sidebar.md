@@ -20,3 +20,4 @@
    * [Template Registry](Template+Registry)
    * [Nested Templates](Nested+Templates)
    * [How-to Integrate](How+to+Integrate+Templates)
+1. [Integration Guide](Integration+Guide)
