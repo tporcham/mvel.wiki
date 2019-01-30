@@ -16,10 +16,10 @@ MVEL 1.x expressions may consist of:
 Contents
 ***
 
-1. [Basic Syntax](Basic Syntax)
+1. [Basic Syntax](BasicSyntax)
 1. [Operators](Operators)
 1. [Value Tests](Value Tests)
-1. [Inline List, Maps and Arrays]
+1. [Inline List, Maps and Arrays](ListsMapsArrays)
 1. [Property Navigation](PropertyNavigation)
 1. [Control Flow](ControlFlow)
 1. [Projections and Folds](ProjectionsFolds)
