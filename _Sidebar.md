@@ -13,3 +13,10 @@
    * [Interceptors](Interceptors)
    * [Typing](Typing)
    * [Language FAQ](Language+FAQ)
+1. [Templating Guide]
+   * [Templating Basics](Templating+Basics)
+   * [Control Flow](Template+Control+Flow)
+   * [Iteration](Template+Iteration)
+   * [Template Registry](Template+Registry)
+   * [Nested Templates](Nested+Templates)
+   * [How-to Integrate](How+to+Integrate+Templates)
