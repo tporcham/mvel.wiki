@@ -13,7 +13,7 @@
    * [Interceptors](Interceptors)
    * [Typing](Typing)
    * [Language FAQ](Language+FAQ)
-1. [Templating Guide]
+1. [Templating Guide](Templating+Guide)
    * [Templating Basics](Templating+Basics)
    * [Control Flow](Template+Control+Flow)
    * [Iteration](Template+Iteration)
