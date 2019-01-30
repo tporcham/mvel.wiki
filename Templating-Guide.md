@@ -13,7 +13,7 @@ Thanks again @{firstName}, we hope to see you soon.
 (No, we don't spam people)
 
 ## The Docs
-1. [The Basics](Templating+Basics)
+1. [Templating Basics](Templating+Basics)
 1. [Control Flow](Template+Control+Flow)
 1. [Iteration](Template+Iteration)
 1. [Template Registry](Template+Registry)
