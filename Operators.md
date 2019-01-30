@@ -18,7 +18,7 @@ The following chart is a complete list and description of all operators present 
 | `<=`  | Less Than or Equal.  Checks to see if the value on the left hand side is less than or equal to the value on the right.   | `2 <= 2` is true |
 | `contains`  | Value Containment Check.  Checks to see if the value on the left contains the value on the right.  For more details on how this operator works, see [Contains Operator](Contains+Operator)   | var contains "Foo"` |
 | `is` or `instanceof`  | Type Checking Operator.  Checks to see if the value on the left is a member of the class on the right. | `var instanceof Integer` |
-| `strsim` | String Similarity Check.  Compares to strings and returns a similarity between them as a percentage. See: [String Similarity Check](StringSimilarityCheck).  | `"foobie" strsim "foobar"` |
+| `strsim` | String Similarity Check.  Compares to strings and returns a similarity between them as a percentage. See: [String Similarity Check](String+Similarity+Check).  | `"foobie" strsim "foobar"` |
 | `soundslike`  | Soundex Check.  Performs a soundex comparison between two strings. See: [Soundex](https://en.wikipedia.org/wiki/Soundex).    | `"foobar" soundslike "fubar"` |
 
 ## Logical Operators
