@@ -4,5 +4,5 @@ This is the documentation for MVEL 1.2.x and 1.3.x. If you are using [MVEL 2.*](
 ## Main Articles
 * [Getting Started Guide](Getting+Started+Guide)
 * [Language Guide](Language+Guide)
-* [Integration Guide](Integration+Guide)
 * [Templating Guide](Templating+Guide)
+* [Integration Guide](Integration+Guide)
