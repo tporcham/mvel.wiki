@@ -1,4 +1,3 @@
-Note About MVEL Documentation  
 This is the documentation for MVEL 1.2.x and 1.3.x. If you are using [MVEL 2.*](https://github.com/mvel/mvel), please proceed to the [Language Guide for 2.0](http://mvel.documentnode.com)
 
 MVEL has largely been inspired by Java syntax, but has some fundamental differences aimed at making it more efficient as an expression language, such as operators that directly support collection, array and string matching, as well as regular expressions.
