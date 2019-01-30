@@ -1,11 +1,11 @@
 All equality checks in MVEL are based on value not _reference_. Therefore the expression `foo == 'bar'` is the equivalent to `foo.equals("bar")` in Java.
 
 ## Testing for Value Emptiness
-MVEL provides a special literal for testing for emptiness of a value, cleverly named empty.  
+MVEL provides a special literal for testing for [emptiness](Value+Emptiness) of a value, cleverly named empty.  
 For example:  
 `foo == empty`
 
-The example expression will be true if the value of foo satisfies any of the requirements of [emptiness](Emptiness).
+The example expression will be true if the value of foo satisfies any of the requirements of [emptiness](Value+Emptiness).
 
 ## Testing for Null
 MVEL allows both the use of the keyword **null** or **nil** to represent a null value.  
