@@ -20,3 +20,5 @@ TemplateInterpreter.parse( registry.getTemplate( "someTemplateName"),
                            vars,
                            registry )
 ```
+### See Also
+* [Templating Guide](Templating+Guide)
