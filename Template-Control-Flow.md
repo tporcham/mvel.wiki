@@ -1,5 +1,5 @@
 MVEL templates support If-Then-Else control flow to produce highly dynamic content from your templates. The full MVEL expression language can be used in the if, elseif expressions. For example:
-```java
+```
 @if{account.active}
   Your account is currently active!
 @elseif{account.status == Account.SUSPENDED}
