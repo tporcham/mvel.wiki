@@ -26,7 +26,7 @@ The following chart is a complete list and description of all operators present 
 | --------- | ----------- | ------- |
 | `&&`       | Logical AND.  Checks to see that the values on both sides of the operator are true.  | `foo && bar` |
 | `\|\|`       | Logical OR.  Checks to see if either the value on the left or the right is true.   | `foo \|\| bar ` |
-| `or`       | Chained OR.  Checks a sequence of values for [emptiness](Emptiness) and returns the first non-empty value.   | `foo or bar or barfoo or 'N/A' ` |
+| `or`       | Chained OR.  Checks a sequence of values for [emptiness](Value+Emptiness) and returns the first non-empty value.   | `foo or bar or barfoo or 'N/A' ` |
 | `~=`       | Regular Expression Match.  Checks to see if the value on the left matches the regular expression on the right.   | `foo ~= '[a-z].+'` |
 
 ## Bitwise Operators
