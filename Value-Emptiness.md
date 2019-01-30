@@ -1,4 +1,3 @@
-# Value Emptiness
 Value emptiness in MVEL is different than a reference being null. Emptiness refers to, and is considered to be true, if any of the following conditions are true:  
 * a reference is **null**
 * an array has a **length of 0**
