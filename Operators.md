@@ -10,7 +10,7 @@ The following chart is a complete list and description of all operators present 
 ## Comparison Operators
 | Operator  | Description | Example |
 | --------- | ----------- | ------- |
-| `==`       | Equality Check.  Checks to see if the **values** on both sides of the operator are **equal**.  Unlike Java, this is not an identity check.   | `"foo" == "foo"` is true  |
+| `==`       | Equality Check.  Checks to see if the **values** on both sides of the operator are **equal**.  Unlike Java, this is not an identity check. See also  [Equality Check](Equality+Check)  | `"foo" == "foo"` is true  |
 | `!=`       | Not Equals Check.  Checks to see if the **values** on both sides of the operator are **not equal**.   | `"foo" != "bar"` is true |
 | `>`       | Greater Than Check.  Checks to see if the value on the left side of the operator is greater than than value on the right.   | `2 > 1` is true |
 | `<`       | Less Than Check.  Checks to see if the value on the left side of the operator is less than value on the right.   | `1 < 2` is true |
