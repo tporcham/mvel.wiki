@@ -1,7 +1,7 @@
 All equality checks in MVEL are based on _value_ not _reference_. Therefore the expression `foo == 'bar'` is the equivalent to `foo.equals("bar")` in Java.
 
-## Comparing values for equality
-Comparing boolean values works as expected:  
+## Comparing against a boolean value
+Comparing only boolean values works as expected:  
 ```java
 true == true // true
 true == false // false
@@ -19,7 +19,6 @@ When numbers and strings are compared to boolean values some special rules apply
 "off" == true // false -- special MVEL feature ;)
 "any other String" == true //true
 ```
-
 
 ## Testing for Value Emptiness
 MVEL provides a special literal for testing for [emptiness](Value+Emptiness) of a value, cleverly named empty.  
