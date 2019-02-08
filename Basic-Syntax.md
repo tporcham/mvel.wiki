@@ -5,10 +5,18 @@ An MVEL expression can be as simple as a single identifier, or as complicated as
 ## Simple Expressions
 MVEL is an expression language and hence supports expressions like
 ```java
+pi = 3.1415 //assigns the value 3.1415 to the variable named "pi"
 3 + 5 // the expression result is 8
 firstName = "John"
-fullName = firstName # " " # "Doe" //results in "John Doe" held be the variable fullName
 ````
+As shown above MVEL does support numbers and Strings in expressions. Numbers can be integers or real numbers - '.' is used as the decimal point separator. Strings start with single or double quote. The starting quote needs to match the closing quote:
+```java
+name = 'John' // ok
+name = "Tom" // ok
+name = "Mike' // illegal expression 
+name = '"Berti' // ok results in the string "Berti
+name = ''Kunibert''// results in an empty String - looks like a bug in MVEL (?)
+```
 
 ## Comments
 MVEL support Java style comments, single line comments starting with //, for example
