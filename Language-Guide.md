@@ -14,7 +14,7 @@ MVEL 1.x expressions may consist of:
 
 1. [Basic Syntax](Basic+Syntax)
 1. [Operators](Operators)
-1. [Comparing Values](Comparing+Values)
+1. [Equality Check](Equality+Check)
 1. [Inline List, Maps and Arrays](Inline+List,+Maps+and+Arrays)
 1. [Property Navigation](Property+Navigation)
 1. [Control Flow](Control+Flow)
