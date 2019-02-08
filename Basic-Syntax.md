@@ -51,4 +51,3 @@ In this particular example, the expression returns the value of a as it is the l
 `return a;`  
 ## See Also
 * [Property Navigation](Property+Navigation)
-* [Language Guide for 2.0](http://mvel.documentnode.com/)
