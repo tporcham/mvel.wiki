@@ -9,16 +9,13 @@ true == false // false
 
 0 == true // false
 "0" == true // false
+1 == true // true
+"1" == true // true
 "" == true // false
 "false" == true // false
 "no" == true // false -- special MVEL feature ;)
 "off" == true // false -- special MVEL feature ;)
 "any other String" == true //true
-
-1 == true // true
-"1" == true // true
-
-"any string" == true // true
 ```
 
 
