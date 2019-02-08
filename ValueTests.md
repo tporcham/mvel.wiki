@@ -1,12 +1,14 @@
 All equality checks in MVEL are based on _value_ not _reference_. Therefore the expression `foo == 'bar'` is the equivalent to `foo.equals("bar")` in Java.
 
-## Boolean Expressions
-
-
+## Comparing values for equality
+Comparing boolean values works as expected:  
 ```java
 true == true // true
 true == false // false
-
+false == false // true
+```
+When numbers and strings are compared to boolean values some special rules apply:
+```java
 0 == true // false
 "0" == true // false
 1 == true // true
