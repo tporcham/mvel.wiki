@@ -3,7 +3,7 @@
 1. [Language Guide](Language+Guide)
    * [Basic Syntax](Basic+Syntax)
    * [Operators](Operators)
-   * [Value Tests](ValueTests)
+   * [Comparing Values](Comparing+Values)
    * [Inline List, Maps and Arrays](Inline+List,+Maps+and+Arrays)
    * [Property Navigation](Property+Navigation)
    * [Control Flow](Control+Flow)
