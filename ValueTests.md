@@ -1,4 +1,26 @@
-All equality checks in MVEL are based on value not _reference_. Therefore the expression `foo == 'bar'` is the equivalent to `foo.equals("bar")` in Java.
+All equality checks in MVEL are based on _value_ not _reference_. Therefore the expression `foo == 'bar'` is the equivalent to `foo.equals("bar")` in Java.
+
+## Boolean Expressions
+
+
+```java
+true == true // true
+true == false // false
+
+0 == true // false
+"0" == true // false
+"" == true // false
+"false" == true // false
+"no" == true // false -- special MVEL feature ;)
+"off" == true // false -- special MVEL feature ;)
+"any other String" == true //true
+
+1 == true // true
+"1" == true // true
+
+"any string" == true // true
+```
+
 
 ## Testing for Value Emptiness
 MVEL provides a special literal for testing for [emptiness](Value+Emptiness) of a value, cleverly named empty.  
